@@ -1,189 +1,234 @@
 <div align="center">
 
-# Faiz Behzad
+👋 Hey, I'm Faiz Behzad
 
-### Full-Stack Developer | Python & Flask | APIs, AI & Automation
+💻 Computer Science Student • Software Builder • AI & Automation Enthusiast
 
-I enjoy taking ideas from simple requirements to working software — designing backend systems, integrating APIs and AI, building functional interfaces, and turning practical problems into usable applications.
+I learn by building — turning ideas into practical software, tools, and experiments.
 
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<p>
+  <a href="https://github.com/faizbehzad">
+    <img src="https://img.shields.io/badge/GitHub-faizbehzad-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/faiz-behzad-716a5631b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
 </div>
 
-<br>
+🚀 Who I Am
 
-## What I Build
+I'm a Computer Science student from Pakistan who enjoys building practical software with Python, Flask, APIs, AI, and automation.
 
-**Web Applications** — Full-stack platforms and utilities built with Flask and modular backend architecture.
+I like taking an idea, breaking it into smaller problems, and turning it into something that actually works.
 
-**Backend & APIs** — REST API design, server-side logic, webhooks, and third-party API integration.
+My current direction is around:
 
-**AI-Powered Tools** — Application features built around the Groq API and other AI integrations.
+🤖 AI-powered applications
 
-**Automation** — Workflow automation with n8n and webhook-driven pipelines connecting local and public services.
+⚙️ Automation & intelligent workflows
 
-**Media & File Processing** — Image, PDF, and file-conversion utilities designed for real-world use.
+🌐 Web applications & APIs
 
-<br>
+🐍 Python & Flask development
 
-## Engineering Focus
+🧠 Machine Learning experiments
 
-- Building practical, usable software over tutorial-style projects
-- Modular backend architecture (Flask Blueprints)
-- API-driven, integration-first application design
-- Automating workflows with webhooks and n8n
-- Development & Deployment — Docker, environment configuration, tunneling and deployment workflows
-- Clean, maintainable application structure
+📱 Mobile application development
 
-<br>
+🛠️ Useful developer & productivity tools
 
-## Tech Stack
+Less talking. More building. Then improving what I built.
+
+🔥 What I'm Building
 
 <table>
 <tr>
-<td valign="top" width="33%">
+<td width="50%">
 
-**Languages**
+🤖 AI & Automation
 
-Python · JavaScript
-TypeScript · SQL
-HTML · CSS
+Building AI-powered tools and automated workflows using modern AI models and platforms such as n8n.
 
 </td>
-<td valign="top" width="33%">
+<td width="50%">
 
-**Backend**
+🌐 Web Development
 
-Flask · REST APIs
-Flask Blueprints
-SQLite · Webhooks
-
-</td>
-<td valign="top" width="33%">
-
-**Frontend / Mobile**
-
-React Native · Expo
-Expo Router
-Responsive Web UI
+Creating practical web applications, APIs, utilities, and user-focused tools with Python & Flask.
 
 </td>
 </tr>
 <tr>
-<td valign="top" width="33%">
+<td width="50%">
 
-**AI & APIs**
+🧠 Machine Learning
 
-Groq API
-AI Integration
-Third-Party API Integration
+Experimenting with ML models and deploying them into usable applications rather than keeping them as notebooks only.
 
 </td>
-<td valign="top" width="33%">
+<td width="50%">
 
-**Automation**
+📱 Cross-Platform Apps
 
-n8n · Webhooks · Workflow Automation
-
-
-</td>
-<td valign="top" width="33%">
-
-**Infrastructure**
-
-Docker · Cloudflare Tunnel
-ngrok · cPanel
+Exploring mobile development with React Native / Expo and connecting applications with intelligent backends.
 
 </td>
 </tr>
 </table>
 
-<br>
+🛠️ Tech Stack
 
-## Featured Projects
+Languages & Core
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+</p>
 
-### Agriculture Portal
-A web-based portal built on a structured backend and database layer to serve agriculture-focused functionality.
+Frameworks & Development
 
-`Python` `Flask` `SQLite`
-[View Repository →](YOUR_REPOSITORY_URL)
+<p>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square"/>
+</p>
 
-</td>
-<td width="50%" valign="top">
+AI, Automation & Tools
 
-### Resume Creator
-A tool for generating structured resumes through a guided, form-driven flow with server-side processing.
+<p>
+  <img src="https://img.shields.io/badge/AI%20%26%20ML-412991?style=flat-square"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
 
-`Python` `Flask` `JavaScript`
-[View Repository →](YOUR_REPOSITORY_URL)
+⭐ Featured Projects
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+🧠 Iris Species Identifier
 
-### Media Explorer
-An application for searching and browsing media content through API-driven data retrieval.
+Machine Learning + React Native
 
-`JavaScript` `REST APIs`
-[View Repository →](YOUR_REPOSITORY_URL)
+An Iris species classifier using an MLP neural network, with the trained model converted to TFLite and connected to a React Native / Expo application.
 
-</td>
-<td width="50%" valign="top">
+🔗 View Repository
 
-### Image Background Remover
-A web-based utility that processes uploaded images to automatically remove backgrounds.
+🌾 Agriculture Portal
 
-`Python` `Flask` `Image Processing`
-[View Repository →](YOUR_REPOSITORY_URL)
+Full-Stack Web Application
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+A full-stack agriculture platform designed to provide agricultural resources, information, and digital services through a user-friendly web experience.
 
-### PDF Converter
-A document conversion tool for transforming files to and from PDF through a server-side pipeline.
+🔗 View Repository
 
-`Python` `Flask` `File Processing`
-[View Repository →](YOUR_REPOSITORY_URL)
+🤖 WhatsApp AI Chatbot
 
-</td>
-<td width="50%" valign="top">
+AI + Automation
 
-&nbsp;
+An AI-powered WhatsApp chatbot built with n8n and AI models for intelligent and automated conversations.
 
-</td>
-</tr>
-</table>
+🔗 View Repository
 
-<br>
+🔎 Media Explorer
 
-## More Projects
+AI + Web Development
 
-| Project | Description | Focus |
-|---|---|---|
-| **Image Converter** | Web-based tool for converting images between supported formats. | File Processing |
-| **Image Resizer** | Utility for resizing images to specified dimensions. | Image Processing |
-| **QR Generator** | Tool for generating QR codes from user input. | Utility |
-| **YouTube Thumbnail Downloader** | Retrieves thumbnail images from YouTube video links. | API Integration |
-| **Calculator App** | Functional calculator with a clean, responsive interface. | Frontend |
+An AI-powered media explorer for analyzing and exploring images and videos with intelligent visual processing.
 
-<br>
+🔗 View Repository
 
-## Connect
+📄 Resume Creator
 
-[LinkedIn](https://www.linkedin.com/in/faiz-behzad-716a5631b/) &nbsp;·&nbsp; [Email](Faizbehzad786@gmail.com) &nbsp;·&nbsp; 
+Python + Web Development
 
+A web-based resume creator that lets users build, customize, and generate professional resumes through an intuitive interface.
 
+🔗 View Repository
+
+🔳 QR Generator
+
+Python + Flask
+
+A web-based QR code generator for quickly creating customizable QR codes.
+
+🔗 View Repository
+
+🖼️ Image Resizer
+
+Python + Web Development
+
+A web-based image resizing tool for creating platform-ready graphics such as thumbnails, covers, and social media images.
+
+🔗 View Repository
+
+📈 My Building Philosophy
+
+       Learn
+         ↓
+       Build
+         ↓
+     Break Things
+         ↓
+       Debug
+         ↓
+      Improve
+         ↓
+        Ship
+         ↓
+       Repeat
+
+I don't want to collect technologies just for the sake of having them on a profile.
+
+I want to understand them well enough to build useful things with them.
+
+🎯 Currently Focused On
+
+🐍 Becoming stronger with Python & Flask
+
+🤖 Building practical AI applications
+
+⚙️ Designing better automation workflows
+
+🌐 Improving full-stack development
+
+🧩 Learning better software architecture
+
+📱 Exploring mobile development
+
+💼 Building toward real-world freelance & software opportunities
+
+📊 GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=faizbehzad&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Faiz's GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faizbehzad&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=faizbehzad&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+🤝 Let's Connect
+
+I'm interested in software development, AI, automation, collaboration, and building useful products.
+
+<p>
+  <a href="https://www.linkedin.com/in/faiz-behzad-716a5631b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Faiz%20Behzad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/faizbehzad">
+    <img src="https://img.shields.io/badge/GitHub-Faiz%20Behzad-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<div align="center">
+
+⚡ Build something. Break something. Learn something. Repeat.
+
+Thanks for stopping by! 🚀
+
+</div>
