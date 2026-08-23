@@ -118,13 +118,7 @@ Every project is a chance to turn something I don't know into something I can bu
 
 <div align="center">
 
-<a href="https://github.com/faizbehzad">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=faizbehzad&theme=tokyonight&hide_border=true" alt="Faiz's GitHub contribution streak">
-</a>
-
-<br><br>
-
-[**View my full contribution history on GitHub →**](https://github.com/faizbehzad)
+<img src="https://streak-stats.demolab.com?user=faizbehzad&theme=tokyonight&hide_border=true" alt="Faiz's GitHub streak">
 
 </div>
 
