@@ -118,13 +118,13 @@ Every project is a chance to turn something I don't know into something I can bu
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=faizbehzad&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Faiz's GitHub statistics">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faizbehzad&layout=compact&hide_border=true&theme=tokyonight" alt="Faiz's top languages">
+<a href="https://github.com/faizbehzad">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=faizbehzad&theme=tokyonight&hide_border=true" alt="Faiz's GitHub contribution streak">
+</a>
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=faizbehzad&theme=tokyonight&hide_border=true" alt="Faiz's GitHub streak">
+[**View my full contribution history on GitHub →**](https://github.com/faizbehzad)
 
 </div>
 
