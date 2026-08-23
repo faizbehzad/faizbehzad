@@ -1,257 +1,120 @@
 <div align="center">
 
-👋 FAIZ BEHZAD
+# 👋 Hi, I'm Faiz Behzad
 
-BUILD • LEARN • AUTOMATE • SHIP
+### Computer Science Student · Software Builder · AI & Automation Enthusiast
 
-Computer Science Student · Software Builder · AI & Automation Enthusiast
+I build practical software with **Python, Flask, AI/ML, automation, and modern web technologies**.
 
-<p>
-<a href="https://github.com/faizbehzad"><img src="https://img.shields.io/badge/GitHub-faizbehzad-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/faiz-behzad-716a5631b/"><img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
+<a href="https://github.com/faizbehzad"><img src="https://img.shields.io/badge/GitHub-faizbehzad-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/faiz-behzad-716a5631b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
 
-👨‍💻 ABOUT ME
+---
 
-I'm Faiz Behzad, a Computer Science student from Pakistan who enjoys turning ideas into working software.
+## 👨‍💻 About Me
 
-My interests sit at the intersection of:
+I'm a Computer Science student from Pakistan who learns by **building, debugging, and shipping**.
 
-🐍 Python & Flask · 🤖 AI & Machine Learning · ⚙️ Automation · 🌐 Web Development · 📱 Mobile Apps
+My main interests are:
 
-I learn by building — experimenting with ideas, solving problems, breaking things, debugging them, and improving what I build.
+- 🤖 AI & Machine Learning
+- ⚙️ AI Automation & n8n Workflows
+- 🐍 Python & Flask
+- 🌐 Web Applications & REST APIs
+- 📱 React Native / Expo
 
-I don't just want to learn technology.
+I'm especially interested in turning ideas into useful tools and gradually moving from learning projects toward **reliable, production-minded software**.
 
-I want to build things with it.
+---
 
-⚡ WHAT I BUILD
+## 🚀 Featured Projects
 
-<table>
-<tr>
-<td align="center" width="25%">
+### 🧠 [Iris Species Identifier](https://github.com/faizbehzad/iris-species-identifier-9652)
+**Machine Learning · TensorFlow Lite · React Native**
 
-🤖
+An Iris species classification project using an MLP neural network, with the trained model converted to TensorFlow Lite and integrated into a React Native / Expo application.
 
-AI
+### 🤖 [WhatsApp AI Chatbot](https://github.com/faizbehzad/Whatsapp-AI-Chatbot)
+**AI · n8n · Automation · APIs**
 
-Machine Learning
-AI-powered applications
-Intelligent tools
+An AI-powered WhatsApp chatbot project exploring automated conversations, workflow orchestration, and AI integrations.
 
-</td>
-<td align="center" width="25%">
+### 🌾 [Agriculture Portal](https://github.com/faizbehzad/Agriculture-Portal)
+**Python · Flask · HTML · CSS · JavaScript**
 
-⚙️
+A practical agriculture-focused web platform bringing useful agricultural information and digital functionality into one application.
 
-AUTOMATION
+### 🔎 [Media Explorer](https://github.com/faizbehzad/Media-Explorer)
+**AI · Media · Web**
 
-n8n workflows
-AI automation
-API integrations
+An interactive project focused on exploring and working with image and video content through a web interface.
 
-</td>
-<td align="center" width="25%">
+---
 
-🌐
+## 🛠️ More Projects
 
-WEB
+| Project | Focus |
+|---|---|
+| 📄 [Resume Creator](https://github.com/faizbehzad/Resume-Creator) | Resume creation and customization |
+| 🔳 [QR Generator](https://github.com/faizbehzad/QR-Generator) | QR codes & barcode generation |
+| 🖼️ [Image Resizer](https://github.com/faizbehzad/Image-Resizer) | Image resizing & aspect-ratio tools |
 
-Python / Flask
-REST APIs
-Practical web tools
+[**→ Explore all repositories**](https://github.com/faizbehzad?tab=repositories)
 
-</td>
-<td align="center" width="25%">
+---
 
-📱
+## 🧰 Tech Stack
 
-APPS
+**Languages**
 
-React Native
-Expo
-Mobile experiments
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-</td>
-</tr>
-</table>
+**Development**
 
-🚀 FEATURED PROJECTS
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
 
-🧠 Iris Species Identifier
+**AI & Automation**
 
-Machine Learning → TFLite → React Native
+![AI & ML](https://img.shields.io/badge/AI_%26_ML-412991?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-A machine-learning based Iris species classifier built around an MLP neural network, with the trained model converted to TensorFlow Lite and integrated into a React Native / Expo application.
+**Tools**
 
-Built with
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-Python Machine Learning TensorFlow Lite React Native Expo
+---
 
-→ VIEW REPOSITORY
+## 🎯 Currently Focused On
 
-🤖 WhatsApp AI Chatbot
+- **Python & Flask** — backend development, APIs, and web applications
+- **AI** — building useful AI-powered applications rather than only demos
+- **Automation** — connecting APIs, AI models, and workflows to solve repetitive tasks
+- **Software Engineering** — cleaner architecture, maintainability, testing, and deployment
 
-AI → n8n → AUTOMATION
+---
 
-An AI-powered WhatsApp chatbot focused on automated and intelligent conversations using n8n workflows and AI models.
-
-Built with
-
-AI n8n Automation APIs
-
-→ VIEW REPOSITORY
-
-🌾 Agriculture Portal
-
-FULL-STACK WEB APPLICATION
-
-A practical agriculture-focused web platform designed to bring useful agricultural information and digital functionality into one place.
-
-Built with
-
-Python Flask HTML CSS JavaScript
-
-→ VIEW REPOSITORY
-
-🔎 Media Explorer
-
-AI + MEDIA + WEB
-
-An AI-powered media exploration project focused on working with images and videos through an interactive web experience.
-
-→ VIEW REPOSITORY
-
-🛠️ MORE PROJECTS
-
-Project
-
-Focus
-
-📄 Resume Creator
-
-Resume creation and customization
-
-🔳 QR Generator
-
-QR code generation
-
-🖼️ Image Resizer
-
-Image resizing and aspect-ratio tools
-
-→ Explore all my repositories
-
-🧰 TECH STACK
-
-🐍 LANGUAGES
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-</p>
-
-🌐 DEVELOPMENT
-
-<p>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white">
-<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge">
-</p>
-
-🤖 AI & AUTOMATION
-
-<p>
-<img src="https://img.shields.io/badge/AI_%26_ML-412991?style=for-the-badge">
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white">
-</p>
-
-🛠️ TOOLS
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</p>
-
-🎯 CURRENTLY FOCUSED ON
-
-<table>
-<tr>
-<td width="50%">
-
-🐍 Python & Flask
-
-Strengthening backend development, APIs, and practical web applications.
-
-</td>
-<td width="50%">
-
-🤖 AI
-
-Moving from experiments toward useful AI-powered applications.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-⚙️ Automation
-
-Connecting APIs, AI models, and workflows to solve repetitive problems.
-
-</td>
-<td width="50%">
-
-🌐 Software Development
-
-Writing cleaner, more maintainable, and production-minded software.
-
-</td>
-</tr>
-</table>
-
-🧭 HOW I LEARN
+## 🧭 My Learning Loop
 
 <div align="center">
 
-IDEA
-
-↓
-
-EXPLORE
-
-↓
-
-BUILD
-
-↓
-
-BREAK / DEBUG
-
-↓
-
-IMPROVE
-
-↓
-
-SHIP
-
-↓
-
-LEARN
-
-↺
+**IDEA → EXPLORE → BUILD → DEBUG → IMPROVE → SHIP → LEARN ↺**
 
 </div>
 
-Every project is another opportunity to understand something I didn't know before.
+Every project is a chance to turn something I don't know into something I can build.
 
-📊 GITHUB ACTIVITY
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -265,19 +128,17 @@ Every project is another opportunity to understand something I didn't know befor
 
 </div>
 
-🌐 LET'S CONNECT
+---
 
-Interested in software development, AI, automation, collaboration, and building useful products?
+## 🌐 Connect
 
-<br>
-
-<a href="https://www.linkedin.com/in/faiz-behzad-716a5631b/"><img src="https://img.shields.io/badge/LINKEDIN-FAIZ%20BEHZAD-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://github.com/faizbehzad"><img src="https://img.shields.io/badge/GITHUB-FAIZ%20BEHZAD-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+I'm interested in **software development, AI, automation, collaboration, and building useful products**.
 
 <div align="center">
 
-⚡ BUILD SOMETHING. BREAK SOMETHING. LEARN SOMETHING.
+<a href="https://www.linkedin.com/in/faiz-behzad-716a5631b/"><img src="https://img.shields.io/badge/LinkedIn-Faiz%20Behzad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/faizbehzad"><img src="https://img.shields.io/badge/GitHub-Faiz%20Behzad-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
-Then do it again. 🚀
+### ⚡ Build. Break. Learn. Ship. Repeat.
 
 </div>
