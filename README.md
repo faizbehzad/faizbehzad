@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Faiz Behzad
 
-### Computer Science Student · Software Builder · AI & Automation Enthusiast
+### Computer Science Student · Software Developer · AI & Automation Enthusiast
 
 I build practical software with **Python, Flask, AI/ML, automation, and modern web technologies**.
 
@@ -37,9 +37,9 @@ I'm especially interested in turning ideas into useful tools and gradually movin
 An Iris species classification project using an MLP neural network, with the trained model converted to TensorFlow Lite and integrated into a React Native / Expo application.
 
 ### 🤖 [WhatsApp AI Chatbot](https://github.com/faizbehzad/Whatsapp-AI-Chatbot)
-**AI · n8n · Automation · APIs**
+**AI · n8n · Groq · Automation · APIs**
 
-An AI-powered WhatsApp chatbot project exploring automated conversations, workflow orchestration, and AI integrations.
+An AI-powered WhatsApp chatbot using n8n workflow orchestration and a Groq-integrated LLM to automate conversational responses through WhatsApp.
 
 ### 🌾 [Agriculture Portal](https://github.com/faizbehzad/Agriculture-Portal)
 **Python · Flask · HTML · CSS · JavaScript**
@@ -84,6 +84,7 @@ An interactive project focused on exploring and working with image and video con
 **AI & Automation**
 
 ![AI & ML](https://img.shields.io/badge/AI_%26_ML-412991?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-000000?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 **Tools**
@@ -98,7 +99,7 @@ An interactive project focused on exploring and working with image and video con
 - **Python & Flask** — backend development, APIs, and web applications
 - **AI** — building useful AI-powered applications rather than only demos
 - **Automation** — connecting APIs, AI models, and workflows to solve repetitive tasks
-- **Software Engineering** — cleaner architecture, maintainability, testing, and deployment
+- **Software Development** — cleaner code, maintainability, testing, and deployment
 
 ---
 
